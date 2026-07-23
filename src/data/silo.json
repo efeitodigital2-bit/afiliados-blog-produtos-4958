@@ -1,0 +1,114 @@
+{
+  "categories": [
+    {
+      "name": "Acessórios Essenciais para Jogos de Tabuleiro",
+      "slug": "acessorios-essenciais-jogos-tabuleiro",
+      "description": "Descubra os acessórios indispensáveis que todo jogador de tabuleiro precisa para otimizar a organização, proteção e aprimorar a experiência de jogo. Encontre guias completos sobre sleeves, organizadores, dados e muito mais, focados em 'Melhores Equipamentos de Jogos de Tabuleiro'.",
+      "subcategories": [
+        {
+          "name": "Organizadores e Armazenamento de Componentes",
+          "slug": "organizadores-armazenamento-componentes",
+          "description": "Mantenha seus jogos de tabuleiro impecáveis! Explore as melhores soluções de organização, desde inserts personalizados a caixas e bandejas, garantindo que seus componentes estejam sempre prontos para a próxima partida. Essencial para 'Melhores Equipamentos de Jogos de Tabuleiro'.",
+          "articles": []
+        },
+        {
+          "name": "Protetores de Cartas e Peças",
+          "slug": "protetores-cartas-pecas",
+          "description": "Preserve a vida útil de seus jogos favoritos. Encontre os melhores sleeves, capas e estojos para proteger suas cartas, miniaturas e outros componentes contra desgaste, derramamentos e danos. Um item crucial entre os 'Melhores Equipamentos de Jogos de Tabuleiro'.",
+          "articles": []
+        },
+        {
+          "name": "Dados e Ferramentas de Rolagem",
+          "slug": "dados-ferramentas-rolagem",
+          "description": "Aprimore suas rolagens com estilo e precisão. Conheça os melhores sets de dados, torres de dados e bandejas de rolagem para garantir justiça e emoção em cada jogada. Parte fundamental dos 'Melhores Equipamentos de Jogos de Tabuleiro'.",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "name": "Upgrades e Componentes Premium",
+      "slug": "upgrades-componentes-premium",
+      "description": "Leve seus jogos de tabuleiro para o próximo nível com componentes de luxo e upgrades que transformam a estética e a imersão. Explore miniaturas detalhadas, marcadores exclusivos e peças personalizadas, tudo para os 'Melhores Equipamentos de Jogos de Tabuleiro'.",
+      "subcategories": [
+        {
+          "name": "Miniaturas e Peças Personalizadas",
+          "slug": "miniaturas-pecas-personalizadas",
+          "description": "Dê vida aos seus jogos com miniaturas pintadas à mão e peças de jogo exclusivas. Descubra onde encontrar e como escolher os melhores upgrades visuais para suas aventuras, um dos 'Melhores Equipamentos de Jogos de Tabuleiro' para colecionadores.",
+          "articles": []
+        },
+        {
+          "name": "Marcadores e Fichas de Luxo",
+          "slug": "marcadores-fichas-luxo",
+          "description": "Substitua os componentes básicos por marcadores de pontos, moedas e fichas de recursos premium. Encontre opções em metal, acrílico e outros materiais para uma experiência tátil superior, elevando seus 'Melhores Equipamentos de Jogos de Tabuleiro'.",
+          "articles": []
+        },
+        {
+          "name": "Componentes de Jogo Alternativos",
+          "slug": "componentes-jogo-alternativos",
+          "description": "Explore substituições de componentes padrão por versões em madeira, resina ou outros materiais de alta qualidade. Melhore a durabilidade e o visual de seus jogos favoritos, parte dos 'Melhores Equipamentos de Jogos de Tabuleiro' para personalização.",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "name": "Tecnologia e Inovação em Jogos de Tabuleiro",
+      "slug": "tecnologia-inovacao-jogos-tabuleiro",
+      "description": "Descubra como a tecnologia pode enriquecer suas sessões de jogos de tabuleiro. De aplicativos auxiliares a gadgets eletrônicos, explore as inovações que modernizam a experiência e se encaixam nos 'Melhores Equipamentos de Jogos de Tabuleiro' do futuro.",
+      "subcategories": [
+        {
+          "name": "Aplicativos e Ferramentas Digitais para Jogos",
+          "slug": "apps-ferramentas-digitais-jogos",
+          "description": "Otimize suas partidas com aplicativos de pontuação, contadores de tempo e ferramentas digitais que simplificam a gestão do jogo e adicionam novas camadas de interatividade. Uma categoria crescente nos 'Melhores Equipamentos de Jogos de Tabuleiro'.",
+          "articles": []
+        },
+        {
+          "name": "Gadgets Eletrônicos para Mesa de Jogo",
+          "slug": "gadgets-eletronicos-mesa-jogo",
+          "description": "Conheça os gadgets que trazem um toque futurista à sua mesa de jogo, como timers inteligentes, sistemas de iluminação reativa e outros dispositivos que elevam a experiência. Essencial para quem busca os 'Melhores Equipamentos de Jogos de Tabuleiro' tecnológicos.",
+          "articles": [
+            {
+              "title": "Desvende os Gadgets Essenciais de 2024: Inovação ao Seu Alcance!",
+              "slug": "primeiro-post"
+            }
+          ]
+        },
+        {
+          "name": "Sistemas de Áudio e Imersão",
+          "slug": "sistemas-audio-imersao",
+          "description": "Crie a atmosfera perfeita para suas aventuras com sistemas de áudio temáticos e soluções de projeção que transportam você e seus amigos para o universo do jogo. Componentes imersivos entre os 'Melhores Equipamentos de Jogos de Tabuleiro'.",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "name": "Ambiente e Conforto do Jogador",
+      "slug": "ambiente-conforto-jogador",
+      "description": "Garanta sessões de jogos longas e agradáveis com os melhores equipamentos para o seu espaço de jogo. Encontre mesas especializadas, cadeiras ergonômicas e soluções de iluminação, todos contribuindo para os 'Melhores Equipamentos de Jogos de Tabuleiro' e a experiência geral.",
+      "subcategories": [
+        {
+          "name": "Mesas de Jogo Especializadas",
+          "slug": "mesas-jogo-especializadas",
+          "description": "Invista em uma mesa de jogo que atenda a todas as suas necessidades, com recursos como rebaixo, porta-copos, gavetas e superfícies otimizadas para a melhor experiência. Um dos 'Melhores Equipamentos de Jogos de Tabuleiro' para o setup ideal.",
+          "articles": []
+        },
+        {
+          "name": "Cadeiras Ergonômicas para Sessões Longas",
+          "slug": "cadeiras-ergonomicas-sessoes-longas",
+          "description": "Mantenha o conforto durante horas de jogo com as melhores cadeiras ergonômicas. Escolha o assento ideal para prevenir dores e maximizar seu foco e diversão, um 'equipamento' essencial para o jogador.",
+          "articles": []
+        },
+        {
+          "name": "Bem-Estar e Preparação do Jogador",
+          "slug": "bem-estar-preparacao-jogador",
+          "description": "Além do equipamento, o bem-estar do jogador é crucial para sessões de jogo otimizadas. Explore dicas e acessórios que contribuem para uma experiência de jogo mais agradável e focada, desde a preparação pessoal até o ambiente, complementando os 'Melhores Equipamentos de Jogos de Tabuleiro'.",
+          "articles": [
+            {
+              "title": "Shampoo, Óleo ou Balm? O Guia Completo para Escolher os Melhores Produtos de Barba [Comparativo 2026]",
+              "slug": "shampoo-oleo-ou-balm-o-guia-completo-para-escolher-os-melhores-produtos-de-barba"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
